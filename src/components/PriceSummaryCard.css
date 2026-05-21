@@ -1,0 +1,70 @@
+/* src/components/PriceSummaryCard.css */
+
+.card {
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 12px;
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.stock-logo {
+    width: 28px;
+    height: 28px;
+    object-fit: contain;
+    border-radius: 4px;
+    border: 1px solid #eee;
+    padding: 1px;
+    background: #fff;
+}
+
+.symbol {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.price {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    padding: 6px 8px;
+    font-size: 14px;
+}
+
+.label {
+    color: #888;
+    font-size: 12px;
+}
+
+.date {
+    margin-top: 10px;
+    font-size: 11px;
+    color: #999;
+    text-align: right;
+}
+
+.dummy-notice {
+    margin-top: 8px;
+    font-size: 11px;
+    color: #e67e22;
+    background: #fef9e7;
+    padding: 6px 10px;
+    border-radius: 4px;
+    border: 1px solid #f0e0b2;
+}
